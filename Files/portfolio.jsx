@@ -131,7 +131,7 @@ const Portfolio = () => {
         <div className="hero-content">
           <div className="hero-image-container fade-in-section">
             <img 
-              src="/Prudhvi.jpeg" 
+              src="/prudhvi.jpeg" 
               alt="Prudhvi Raju Vanka"
               className="hero-image"
             />
